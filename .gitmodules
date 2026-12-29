@@ -28,3 +28,6 @@
 [submodule "graphify"]
 	path = graphify
 	url = git@github.com:Graphify-Labs/graphify.git
+[submodule "unlazy"]
+	path = unlazy
+	url = git@github.com:Leonxlnx/unlazy.git
