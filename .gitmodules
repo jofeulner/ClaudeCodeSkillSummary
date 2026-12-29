@@ -25,3 +25,6 @@
 [submodule "markitdown"]
 	path = markitdown
 	url = git@github.com:microsoft/markitdown.git
+[submodule "graphify"]
+	path = graphify
+	url = git@github.com:Graphify-Labs/graphify.git
