@@ -22,3 +22,6 @@
 [submodule "humanizer"]
 	path = humanizer
 	url = git@github.com:blader/humanizer.git
+[submodule "markitdown"]
+	path = markitdown
+	url = git@github.com:microsoft/markitdown.git
